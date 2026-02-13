@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "brand-name-generator": {
+      "type": "stdio",
+      "command": "node",
+      "args": [
+        "/Users/channarongbuapim/Desktop/mcp-projects/brand-name-generator/index.js"
+      ],
+      "env": {}
+    }
+  }
+}
